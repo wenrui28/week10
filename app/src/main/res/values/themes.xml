@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Week10MovieApp" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>

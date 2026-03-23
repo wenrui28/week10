@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Movie Database</string>
+    <string name="poster_desc">Movie poster</string>
+</resources>
